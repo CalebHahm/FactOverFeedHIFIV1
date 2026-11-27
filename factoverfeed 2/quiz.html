@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the post quiz · Fact Over Feed</title>
+<meta name="description" content="Practise spotting personal stories, promotions and medical evidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23183324'/%3E%3Cpath d='M10 26V6h12l-2 4 2 4H10' stroke='%23F6CC45' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="quiz">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main">
+
+<section class="section" id="quiz"><div class="wrap stack" style="gap:16px">
+<div id="quiz-play" class="stack" style="gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span class="tag">SPOT THE POST</span><span style="font-weight:600;font-size:14px;color:var(--muted)">Post <span id="q-num">1</span> of 4</span></div>
+<div class="progress"><span id="q-progress" style="width:0"></span></div>
+<h1 style="font-size:clamp(26px,5vw,36px)">What are you really looking at?</h1>
+<article class="post" aria-label="Example post">
+<div class="post-head"><span class="avatar" id="q-avatar" aria-hidden="true">J</span><span class="stack" style="gap:0"><strong id="q-handle" style="font-size:14px">glowup.with.jen</strong><span class="small" style="font-size:12px">Example post · not a real account</span></span></div>
+<p id="q-text" style="font-size:16px"></p><span id="q-meta" class="small"></span>
+</article>
+<fieldset class="options" id="q-options"><legend>This post is mostly a…</legend></fieldset>
+<div id="q-feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+<button id="q-next" class="btn btn-dark" type="button" hidden>Next post</button>
+</div>
+<div id="quiz-done" class="stack" style="gap:16px" hidden>
+<div class="result"><span style="font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--yellow)">YOUR RESULT</span><span class="score" id="r-score" tabindex="-1">0/4</span><p id="r-line" style="color:var(--sage-100)"></p></div>
+<div class="card stack" style="gap:10px"><h3>Red flags you practised</h3><div id="r-review"></div><p class="small">Your answers stay on your device. We don't collect or store them.</p></div>
+<div class="grid-2"><a class="btn btn-yellow" href="help.html">Where to get real answers</a><a class="btn btn-outline" href="checklist.html">Review the checklist</a></div>
+<button id="q-restart" class="btn-link" type="button">Try again</button>
+</div>
+<p class="small">Example posts are written for practice and don't show real people or accounts.</p>
+</div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
