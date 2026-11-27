@@ -16,9 +16,3 @@ Plain HTML, CSS and JavaScript. No build step, no cookies, no tracking: quiz ans
 
 ## Example details
 The workshop date, reviewer month and contact email are example values for this prototype.
-
-## Publish on GitHub Pages
-1. Create a new public repository (for example `factoverfeed`).
-2. Upload everything in this folder (keep the `assets` folder).
-3. Go to Settings › Pages, set Source to "Deploy from a branch", choose `main` and `/ (root)`, then Save.
-4. Your site appears at `https://<your-username>.github.io/factoverfeed/` within a minute or two.
